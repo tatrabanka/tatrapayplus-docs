@@ -12,6 +12,8 @@ jobs:
   build:
     name: Build Docusaurus
     runs-on: ubuntu-latest
+    env:
+      DOCS_PAGES_MODE: github-preview
     steps:
       - uses: actions/checkout@v4
         with:

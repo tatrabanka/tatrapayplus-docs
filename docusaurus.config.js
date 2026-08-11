@@ -8,6 +8,32 @@ import { themes as prismThemes } from "prism-react-renderer";
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
+const organizationName = "tatrabanka";
+const projectName = "tatrapayplus-docs";
+
+/**
+ * Controls url/baseUrl for different hosting targets:
+ * - local (default): sdk.tatrabanka.sk at / — for `npm start` and production cutover
+ * - github-preview: tatrabanka.github.io/tatrapayplus-docs/ — GitHub Pages without custom domain
+ * - production: same as local; set in deploy.yml after sdk.tatrabanka.sk cutover
+ */
+const pagesMode = process.env.DOCS_PAGES_MODE || "local";
+const siteUrls = {
+  local: {
+    url: "https://sdk.tatrabanka.sk",
+    baseUrl: "/",
+  },
+  "github-preview": {
+    url: `https://${organizationName}.github.io`,
+    baseUrl: `/${projectName}/`,
+  },
+  production: {
+    url: "https://sdk.tatrabanka.sk",
+    baseUrl: "/",
+  },
+};
+const { url, baseUrl } = siteUrls[pagesMode] ?? siteUrls.local;
+
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   // noIndex: true,
@@ -15,16 +41,13 @@ const config = {
   tagline: "Create the future of banking with us.",
   favicon: "img/favicon.ico",
 
-  // Set the production url of your site here
-  url: "https://sdk.tatrabanka.sk",
-  // Set the /<baseUrl>/ pathname under which your site is served
-  // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: "/",
+  url,
+  baseUrl,
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: "tatrabanka", // Usually your GitHub org/user name.
-  projectName: "tatrapayplus-docs", // Usually your repo name.
+  organizationName,
+  projectName,
   deploymentBranch: "main",
   trailingSlash: false,
 
