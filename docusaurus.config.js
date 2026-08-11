@@ -23,7 +23,7 @@ const config = {
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: "smartbase-sk", // Usually your GitHub org/user name.
+  organizationName: "tatrabanka", // Usually your GitHub org/user name.
   projectName: "tatrapayplus-docs", // Usually your repo name.
   deploymentBranch: "main",
   trailingSlash: false,
@@ -48,7 +48,7 @@ const config = {
           sidebarPath: "./sidebars.js",
           docItemComponent: "@theme/ApiItem",
           editUrl:
-            "https://github.com/SmartBase-SK/tatrapayplus-docs/blob/main/",
+            "https://github.com/tatrabanka/tatrapayplus-docs/blob/main/",
         },
         theme: {
           customCss: "./src/css/custom.css",
@@ -151,7 +151,7 @@ const config = {
             items: [
               {
                 label: "GitHub",
-                href: "https://github.com/SmartBase-SK/tatrapayplus-node",
+                href: "https://github.com/tatrabanka/tatrapayplus-node",
               },
               {
                 label: "Developer Portal",
