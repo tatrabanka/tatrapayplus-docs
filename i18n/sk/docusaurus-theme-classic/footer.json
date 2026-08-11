@@ -17,14 +17,14 @@
   },
   "link.item.label.GitHub": {
     "message": "GitHub",
-    "description": "The label of footer link with label=GitHub linking to https://github.com/SmartBase-SK/tatrapayplus-node"
+    "description": "The label of footer link with label=GitHub linking to https://github.com/tatrabanka/tatrapayplus-node"
   },
   "link.item.label.Developer Portal": {
     "message": "Developer Portál",
     "description": "The label of footer link with label=Developer Portal linking to https://developer.tatrabanka.sk/pages/devportal/sk/#/"
   },
   "copyright": {
-    "message": "Copyright © 2025 Smartbase.",
+    "message": "Copyright © 2025 Tatra banka.",
     "description": "The footer copyright"
   }
 }

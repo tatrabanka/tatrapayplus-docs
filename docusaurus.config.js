@@ -183,7 +183,7 @@ const config = {
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} Smartbase.`,
+        copyright: `Copyright © ${new Date().getFullYear()} Tatra banka.`,
       },
       prism: {
         theme: prismThemes.github,
